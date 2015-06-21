@@ -1,0 +1,2 @@
+Here's a little preview of what the homepage may look like. The background image will change on every refresh, because of a tiny javascript snippet near the top of the document. If you disable javascript on your machine, please set the background-image css property of the body to whatever image you wish.
+![The default home-page.](https://github.com/selcal/Dark-Home/blob/master/example.png?raw=true)
